@@ -1,0 +1,10 @@
+<!-- صفحة المشاريع -->
+ {% extends "portfolio/base.html" %}
+{% block content %}
+<h2>كل المشاريع</h2>
+<ul>
+    {% for project in projects %}
+        <li>{{ project.title }} - {{ project.description }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

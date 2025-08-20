@@ -1,0 +1,19 @@
+<!-- الصفحة الرئيسية -->
+ 
+{% extends "portfolio/base.html" %}
+{% block content %}
+<h2>مرحبًا بك في موقعي</h2>
+<h3>المشاريع الأخيرة:</h3>
+<ul>
+    {% for project in projects %}
+        <li>{{ project.title }} - {{ project.description }}</li>
+    {% endfor %}
+</ul>
+
+<h3>المهارات:</h3>
+<ul>
+    {% for skill in skills %}
+        <li>{{ skill.name }} ({{ skill.level }})</li>
+    {% endfor %}
+</ul>
+{% endblock %}

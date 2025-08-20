@@ -1,0 +1,5 @@
+Django==5.2.5
+psycopg[binary]>=3.1
+Pillow>=10.0
+python-dotenv>=1.0
+whitenoise>=6.7

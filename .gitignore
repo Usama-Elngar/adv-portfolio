@@ -1,0 +1,25 @@
+# بيئة افتراضية
+.venv/
+env/
+venv/
+
+# ملفات Python مؤقتة
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# قاعدة بيانات SQLite (لو موجودة)
+db.sqlite3
+
+# إعدادات خاصة بـ VS Code أو PyCharm
+.vscode/
+.idea/
+
+# ملفات Static و Media المجمعة
+/staticfiles/
+/media/
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
